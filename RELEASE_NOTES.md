@@ -1,18 +1,20 @@
-# EasyMCServer v1.3.0
+## EasyMCServer v1.3.1 · 빌드 6
 
-macOS 14 이상에서 Minecraft Java Edition 서버를 관리할 수 있는 앱입니다. Apple Silicon과 Intel Mac을 모두 지원합니다.
+[macOS 앱 ZIP 다운로드](https://github.com/dohyahn/EasyMCServer-Release/releases/download/v1.3.1/EasyMCServer-macOS.zip) · [SHA-256](https://github.com/dohyahn/EasyMCServer-Release/releases/download/v1.3.1/EasyMCServer-macOS.zip.sha256)
 
-## 새 기능
+### 변경 사항
 
-- 서버별 CPU, RAM, TPS, MSPT, 디스크 사용량 및 가동 시간 표시, 그래프와 CSV 내보내기
-- 재시작, 백업, 공지, 서버 명령의 예약 실행과 실행 기록
-- ZIP 백업, 무결성 확인, 보관 정책 및 복원
-- 이 공개 저장소의 GitHub Releases를 확인하고 서명을 검증하는 앱 업데이트 기능
+- 성능 탭과 새 기록, CSV에서 TPS 측정을 제거했습니다. 기존 기록의 다른 항목은 유지합니다.
+- MSPT는 로컬 JMX에서 읽습니다. 성능 측정용 명령이 서버 콘솔이나 로그에 남지 않습니다.
+- 접속자 그래프의 눈금, 최댓값과 마우스를 올렸을 때의 인원은 모두 정수로 표시합니다.
+- 실시간 MSPT와 Java 프로세스의 RAM 사용량을 1초 간격으로 갱신합니다.
+- 콘솔의 서버 폴더와 실행용 Java 항목은 아이콘, 제목, 값의 시작 위치를 맞췄습니다.
+- 실행용 Java 아래에서 서버별 JVM 인수를 편집할 수 있습니다. 힙 설정은 성능 탭과 공유하며 다음 실행 또는 재시작부터 적용됩니다.
 
-## 설치
+### 사용 방법
 
-`Minecraft-Server-Manager-macOS.zip`을 다운로드하고 압축을 풀어 `Minecraft Server Manager.app`을 응용 프로그램 폴더에 옮기세요.
+- **v1.3.0에서 업데이트**하려면 EasyMCServer 메뉴의 **앱 업데이트 확인…**을 누른 뒤 다운로드와 설치를 진행하세요. 앱은 ZIP의 SHA-256과 Ed25519 서명을 확인합니다.
+- **MSPT**를 보려면 서버 설정에서 `enable-jmx-monitoring`을 켜고 JDK 11 이상으로 서버를 재시작하세요. 서버가 JMX 틱 정보를 제공하지 않으면 값 옆에 안내가 표시됩니다.
+- **JVM 인수**에는 `-Xms1G -Xmx4G -XX:+UseG1GC`처럼 입력합니다. 공백이 있는 값은 따옴표로 감싸세요. 실행 파일이나 `-jar`는 앱에서 지정합니다.
 
-이 앱은 임시 코드 서명으로 빌드했으며 Apple 공증은 받지 않았습니다. 업데이트 파일은 앱에 포함된 Ed25519 공개키로 검증합니다.
-
-소스 코드와 macOS 빌드 테스트는 [EasyMCServer](https://github.com/dohyahn/EasyMCServer)에 있습니다.
+macOS 14 이상에서 Apple Silicon과 Intel Mac을 지원합니다. 직접 설치할 경우 ZIP을 풀고 `EasyMCServer.app`을 응용 프로그램 폴더로 옮기세요. 앱은 임시 코드 서명을 사용하며 Apple 공증은 받지 않았습니다.

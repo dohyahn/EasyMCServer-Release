@@ -1,7 +1,7 @@
 {
-  "build": 5,
+  "build": 6,
   "minimum": "14.0",
-  "sha256": "e703af03a5e8b12235f0ec773cf5f4b19108521aeb57ba41844899b3175ed9ad",
-  "signature": "qy3bOtdYXNutu+uoA6VnqpVAguJ/+GsqdBsyhLQiqAY3l8E9Aagurj60hgVMfjl24GwsokjIfqm90GNfvPgcDA==",
-  "version": "1.3.0"
+  "sha256": "a79171da01dcf8aa50a56a4160b7750175b64daf840935eb23c13459276e9cad",
+  "signature": "zNGz6OGmqq/OxDm1YKi+kEIXrxvqIkr3M8fOOYmoh/Szw2f5d/Qx6FkqRjKoYWafz3At8IkbwqsTWr5PDcBmAA==",
+  "version": "1.3.1"
 }

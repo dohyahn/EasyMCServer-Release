@@ -8,8 +8,10 @@ Minecraft Java Edition 서버를 설치하고 관리하는 macOS 앱입니다.
 - 성능 그래프, 예약 작업, 백업과 복원
 - GitHub Releases를 통한 앱 업데이트
 
-[최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/raw/refs/heads/main/EasyMCServer-macOS.zip) · [릴리스 노트](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
+[최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/releases/latest/download/EasyMCServer-macOS.zip) · [릴리스 노트](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
 
-압축을 풀고 `EasyMCServer.app`을 응용 프로그램 폴더에 옮겨 실행하세요. 현재 ZIP은 임시 코드 서명을 사용하며 Apple 공증은 받지 않았습니다.
+기존 v1.3.0 사용자는 **EasyMCServer → 앱 업데이트 확인…**에서 v1.3.1을 설치할 수 있습니다. MSPT 측정은 서버 설정에서 `enable-jmx-monitoring`을 켜고 JDK 11 이상으로 서버를 재시작하면 지원되는 서버에서 사용할 수 있습니다.
+
+직접 설치할 때는 압축을 풀고 `EasyMCServer.app`을 응용 프로그램 폴더에 옮겨 실행하세요. 현재 ZIP은 임시 코드 서명을 사용하며 Apple 공증은 받지 않았습니다.
 
 소스 코드와 빌드 기록은 [EasyMCServer](https://github.com/dohyahn/EasyMCServer)에 있습니다. Minecraft와 각 서버 구동기의 상표 및 라이선스는 해당 소유자에게 있습니다.
