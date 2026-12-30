@@ -8,7 +8,7 @@ Minecraft Java Edition 서버를 설치하고 관리하는 macOS 앱입니다.
 - 성능 그래프, 예약 작업, 백업과 복원
 - GitHub Releases를 통한 앱 업데이트
 
-[최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
+[최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/raw/refs/heads/main/Minecraft-Server-Manager-macOS.zip) · [릴리스 노트](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
 
 압축을 풀고 `Minecraft Server Manager.app`을 응용 프로그램 폴더에 옮겨 실행하세요. 현재 ZIP은 임시 코드 서명을 사용하며 Apple 공증은 받지 않았습니다.
 
