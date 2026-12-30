@@ -10,7 +10,9 @@ Minecraft Java Edition 서버를 설치하고 관리하는 macOS 앱입니다.
 
 [최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/releases/latest/download/EasyMCServer-macOS.zip) · [릴리스 노트](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
 
-기존 v1.3.0 사용자는 **EasyMCServer → 앱 업데이트 확인…**에서 v1.3.1을 설치할 수 있습니다. MSPT 측정은 서버 설정에서 `enable-jmx-monitoring`을 켜고 JDK 11 이상으로 서버를 재시작하면 지원되는 서버에서 사용할 수 있습니다.
+v1.3.0 및 v1.3.1 사용자는 **EasyMCServer → 앱 업데이트 확인…**에서 v1.3.2를 설치할 수 있습니다. 현재 버전은 사이드바 왼쪽 하단에 표시됩니다.
+
+**성능 → MSPT → JMX 모니터링 활성화**에서 틱 시간 측정을 켤 수 있습니다. 지원되는 Minecraft 1.16 이상 서버와 호환되는 JDK 11 이상이 필요합니다.
 
 직접 설치할 때는 압축을 풀고 `EasyMCServer.app`을 응용 프로그램 폴더에 옮겨 실행하세요. 현재 ZIP은 임시 코드 서명을 사용하며 Apple 공증은 받지 않았습니다.
 
