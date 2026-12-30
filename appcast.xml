@@ -7,7 +7,7 @@
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/dohyahn/EasyMCServer-Release/releases/download/v1.3.0/Minecraft-Server-Manager-macOS.zip" type="application/octet-stream" length="11032113" sparkle:edSignature="kORC4666DH8jO73rHzZn4Q+y+3RvzusRM9pJVJxmwrxTCkj+7ORrOkiJDGo712k1hFI9Nd1UuJmGi1XIKbiNCQ==" />
+      <enclosure url="https://github.com/dohyahn/EasyMCServer-Release/releases/download/v1.3.0/EasyMCServer-macOS.zip" type="application/octet-stream" length="11032113" sparkle:edSignature="qy3bOtdYXNutu+uoA6VnqpVAguJ/+GsqdBsyhLQiqAY3l8E9Aagurj60hgVMfjl24GwsokjIfqm90GNfvPgcDA==" />
     </item>
   </channel>
 </rss>
