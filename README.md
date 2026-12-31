@@ -10,7 +10,9 @@ Minecraft Java Edition 서버를 설치하고 관리하는 macOS 앱입니다.
 
 [최신 버전 다운로드](https://github.com/dohyahn/EasyMCServer-Release/releases/latest/download/EasyMCServer-macOS.zip) · [릴리스 노트](https://github.com/dohyahn/EasyMCServer-Release/releases/latest)
 
-v1.3.0 및 v1.3.1 사용자는 **EasyMCServer → 앱 업데이트 확인…**에서 v1.3.2를 설치할 수 있습니다. 현재 버전은 사이드바 왼쪽 하단에 표시됩니다.
+v1.3.0, v1.3.1, v1.3.2 사용자는 **EasyMCServer → 앱 업데이트 확인…**에서 v1.3.3을 설치할 수 있습니다. 현재 버전은 사이드바 왼쪽 하단에 표시됩니다.
+
+**앱 설정 → 일반 → 전원 관리**에서 서버 실행 중 Mac의 자동 잠자기 방지를 켜거나 끌 수 있습니다. 기본값은 켜짐입니다. **콘솔 → JVM 인수 → 편집…**에서 메모리와 GC 예시를 선택할 수 있습니다.
 
 **성능 → MSPT → JMX 모니터링 활성화**에서 틱 시간 측정을 켤 수 있습니다. 지원되는 Minecraft 1.16 이상 서버와 호환되는 JDK 11 이상이 필요합니다.
 
